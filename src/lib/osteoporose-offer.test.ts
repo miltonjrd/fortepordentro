@@ -5,11 +5,11 @@ describe('Oferta de osteoporose escolhida pelo autor', () => {
   it('tem preço de referência de R$ 217,00', () => {
     expect(osteoporoseOffer.originalPrice).toBe(217);
   });
-  it('vende por R$ 97,00', () => {
-    expect(osteoporoseOffer.price).toBe(97);
+  it('vende por R$ 47,00', () => {
+    expect(osteoporoseOffer.price).toBe(47);
   });
-  it('calcula economia de R$ 120,00', () => {
-    expect(osteoporoseSavings).toBe(120);
+  it('calcula economia de R$ 170,00', () => {
+    expect(osteoporoseSavings).toBe(170);
   });
 });
 describe('Checkout do manual', () => {

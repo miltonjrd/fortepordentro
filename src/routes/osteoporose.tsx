@@ -39,13 +39,13 @@ export const Route = createFileRoute("/osteoporose")({
       {
         name: "description",
         content:
-          "Conheça o manual educativo de saúde óssea: alimentação, exercícios adaptados e prevenção de quedas e fraturas. Por R$ 97,00.",
+          "Conheça o manual educativo de saúde óssea: alimentação, exercícios adaptados e prevenção de quedas e fraturas. Por R$ 47,00.",
       },
       { property: "og:title", content: "Mais Forte Ainda por Dentro: Saúde óssea e osteoporose" },
       {
         property: "og:description",
         content:
-          "O complemento do e-book Forte por Dentro para cuidar de ossos e músculos. Manual educativo do Dr. Mauro Pedrin por R$ 97,00.",
+          "O complemento do e-book Forte por Dentro para cuidar de ossos e músculos. Manual educativo do Dr. Mauro Pedrin por R$ 47,00.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

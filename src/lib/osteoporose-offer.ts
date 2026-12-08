@@ -1,6 +1,6 @@
 export const osteoporoseOffer = {
   originalPrice: 217,
-  price: 97,
+  price: 47,
   checkoutUrl: "https://pay.hotmart.com/Y108253778O" as string | null,
 };
 
